@@ -32,7 +32,8 @@ const Page = (): JSX.Element => (
           Improve your front-end skills by building projects
         </h1>
         <p className="text-[15px] leading-5 font-normal text-(--grayish-blue)">
-          Scan the QR code to visit Frontend Mentor and take your coding skills to the next level
+          Scan the QR code to visit Frontend Mentor and take your coding skills
+          to the next level
         </p>
       </div>
     </div>

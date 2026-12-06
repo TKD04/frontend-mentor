@@ -31,8 +31,12 @@ const Page = (): JSX.Element => (
           src={userAvatarImg}
         />
         <h1 className="mb-2 text-2xl font-semibold">Jessica Randall</h1>
-        <span className="mb-6 text-sm font-semibold text-(--green)">London, United Kingdom</span>
-        <p className="text-[14px] font-normal">&quot;Front-end developer and avid reader.&quot;</p>
+        <span className="mb-6 text-sm font-semibold text-(--green)">
+          London, United Kingdom
+        </span>
+        <p className="text-[14px] font-normal">
+          &quot;Front-end developer and avid reader.&quot;
+        </p>
       </div>
       <ul className="flex flex-col gap-4 text-center">
         {SOCIAL_SITE_LINKS.map((socialSiteLink) => (

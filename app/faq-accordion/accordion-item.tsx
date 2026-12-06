@@ -14,7 +14,12 @@ interface AccordionItemProps {
   readonly item: AccordionItemData;
 }
 
-const AccordionItem = ({ handleClick, index, isOpen, item }: AccordionItemProps): JSX.Element => (
+const AccordionItem = ({
+  handleClick,
+  index,
+  isOpen,
+  item,
+}: AccordionItemProps): JSX.Element => (
   <li className="border-b border-b-(--light-pink) py-5 first:pt-0 last:border-b-0 last:pb-0 md:py-6">
     <details open={isOpen}>
       <summary

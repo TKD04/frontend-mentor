@@ -144,7 +144,10 @@ export default defineConfig([
   },
   {
     extends: [jsdocPlugin.configs["flat/recommended-tsdoc-error"]],
-    files: ["{app,components,features}/**/*.ts", "{constants,hooks,lib}/**/*.ts"],
+    files: [
+      "{app,components,features}/**/*.ts",
+      "{constants,hooks,lib}/**/*.ts",
+    ],
     name: "tsdoc",
     plugins: {
       tsdoc: tsdocPlugin,
@@ -182,8 +185,14 @@ export default defineConfig([
     },
   },
   {
-    extends: [vitestPlugin.configs.all, testingLibraryPlugin.configs["flat/react"]],
-    files: ["{app,components,features}/**/*.test.{ts,tsx}", "{constants,hooks,lib}/**/*.test.ts"],
+    extends: [
+      vitestPlugin.configs.all,
+      testingLibraryPlugin.configs["flat/react"],
+    ],
+    files: [
+      "{app,components,features}/**/*.test.{ts,tsx}",
+      "{constants,hooks,lib}/**/*.test.ts",
+    ],
     name: "test",
     settings: {
       vitest: {

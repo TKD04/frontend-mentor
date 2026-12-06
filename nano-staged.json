@@ -1,4 +1,4 @@
 {
   "*.{html,css,js,mjs,ts,tsx,json,yml,yaml,toml,md}": "bun run format",
-  "*.{ts?(x),mjs}": ["eslint"]
+  "*.{mjs,ts,tsx}": "bun run lint"
 }
